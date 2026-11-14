@@ -4,6 +4,7 @@ header:
   teaser: incentives.png
 title: "When Thinking Pays Off: Incentive Alignment for Human-AI Collaboration"
 collection: publications
+category: conferences
 permalink: /publication/incentive_alignment_hai
 excerpt: 'This study proposes an alternative incentive mechanism to address systematic overreliance in human-AI collaboration, demonstrating through behavioral experiments that appropriately designed incentives can enhance collaboration quality.'
 date: 2026-06-01

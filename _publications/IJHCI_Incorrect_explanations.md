@@ -1,6 +1,7 @@
 ---
 title: "Don't be fooled: The misinformation effect of explanations in human–AI collaboration"
 collection: publications
+category: manuscripts
 permalink: /publication/misinformation_effect_xai
 excerpt: 'This study reveals that incorrect explanations in AI systems create a misinformation effect, impairing human procedural knowledge and team performance both during and after collaboration.'
 date: 2025-11-01

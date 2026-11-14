@@ -4,6 +4,7 @@ header:
   teaser: Mental_models.png
 title: "Development of Mental Models in Human-AI Collaboration: A Conceptual Framework"
 collection: publications
+category: conferences
 permalink: /publication/mental_models_hai
 excerpt: 'This paper presents an integrated framework identifying three complementary mental models that develop through continuous interaction with AI systems and guide purposeful collaboration design.'
 date: 2025-12-01

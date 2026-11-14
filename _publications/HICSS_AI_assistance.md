@@ -1,6 +1,7 @@
 ---
 title: "Designing AI Assistants for Novices: Bridging Knowledge Gaps in Onboarding"
 collection: publications
+category: conferences
 permalink: /publication/ai_assistants_novices
 excerpt: 'This study evaluates an AI assistant designed to support novice onboarding in pharmaceutical manufacturing through metadata filtering, graduated complexity, and sequential query generation.'
 date: 2025-01-07

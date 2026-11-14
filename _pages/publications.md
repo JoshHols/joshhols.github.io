@@ -25,7 +25,7 @@ author_profile: true
     {% endif %}
     <h3 class="pub-card-title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
     <p class="pub-card-meta">
-      Published in <i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}
+      {% if post.category == 'preprints' %}Preprint &middot; {% else %}Published in {% endif %}<i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}
     </p>
   </div>
 {% endfor %}
@@ -43,7 +43,7 @@ author_profile: true
         {{ post.citation | split: '"' | first | strip }}<br>
       {% endif %}
       {% if post.venue %}
-        Published in <i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}
+        {% if post.category == 'preprints' %}Preprint &middot; {% else %}Published in {% endif %}<i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}
       {% endif %}
     </div>
     <a href="{{ base_path }}{{ post.url }}" class="pub-link">Read more &rarr;</a>

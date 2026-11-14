@@ -3,6 +3,7 @@ header:
   teaser: ai_data_centric.png
 title: "Data Quality Challenges in Retrieval-Augmented Generation"
 collection: publications
+category: conferences
 permalink: /publication/dq_challenges_rag
 excerpt: 'This study develops a dimensional framework for data quality in RAG systems through semi-structured interviews, revealing new dimensions concentrated in early pipeline stages that necessitate dynamic quality management.'
 date: 2025-12-01

@@ -1,0 +1,1 @@
+markdown_generator/sync_publications.py

@@ -1,6 +1,7 @@
 ---
 title: "From Consumption to Collaboration: Measuring Interaction Patterns to Augment Human Cognition in Open-Ended Tasks"
 collection: publications
+category: conferences
 permalink: /publication/From_Consumption_to_Collaborat
 excerpt: 'Automatically imported publication.'
 date: 2025-01-01

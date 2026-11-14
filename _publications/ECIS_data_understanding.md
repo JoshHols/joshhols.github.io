@@ -1,6 +1,7 @@
 ---
 title: "Understanding Data Understanding: A Framework to Navigate the Intricacies of Data Analytics"
 collection: publications
+category: conferences
 permalink: /publication/data_understanding_framework
 excerpt: 'This study presents a framework identifying five dimensions of data understanding to guide organizations in leveraging complex datasets for insightful analysis.'
 date: 2024-05-13

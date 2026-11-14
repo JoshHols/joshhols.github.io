@@ -3,6 +3,7 @@ header:
   teaser: ai_mental_models.png
 title: "A Multi-Actor Benefit Classification for Inter-Organizational Data Sharing in Ecosystems"
 collection: publications
+category: conferences
 permalink: /publication/data_sharing_ecosystems
 excerpt: 'This study develops a classification framework of 22 direct and indirect benefits for understanding value creation across multiple actors in inter-organizational data sharing ecosystems.'
 date: 2025-12-01

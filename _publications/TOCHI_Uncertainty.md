@@ -4,6 +4,7 @@ header:
   teaser: tochi.png
 title: "Balancing the Unknown: Exploring Human Reliance on AI Advice under Aleatoric and Epistemic Uncertainty"
 collection: publications
+category: manuscripts
 permalink: /publication/uncertainty_human_ai
 excerpt: 'This work presents two behavioral experiments examining how different types of uncertainty (aleatoric and epistemic) affect human reliance on AI advice in decision-making.'
 date: 2025-12-09
