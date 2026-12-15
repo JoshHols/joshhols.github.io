@@ -8,7 +8,7 @@ category: manuscripts
 permalink: /publication/uncertainty_human_ai
 excerpt: 'This work presents two behavioral experiments examining how different types of uncertainty (aleatoric and epistemic) affect human reliance on AI advice in decision-making.'
 date: 2025-12-09
-venue: 'ACM Transactions on Computer-Human Interaction'
+venue: 'ACM Transactions on Computer-Human Interaction (TOCHI)'
 paperurl: 'https://dl.acm.org/doi/full/10.1145/3762813'
 citation: 'Holstein, J., Böcking, L., Spitzer, P., Kühl, N., Vössing, M., Satzger, G. (2025) "Balancing the Unknown: Exploring Human Reliance on AI Advice under Aleatoric and Epistemic Uncertainty." <i>ACM Transactions on Computer-Human Interaction</i>. 32(6): 1-34.'
 ---

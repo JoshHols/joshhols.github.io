@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/misinformation_effect_xai
 excerpt: 'This study reveals that incorrect explanations in AI systems create a misinformation effect, impairing human procedural knowledge and team performance both during and after collaboration.'
 date: 2025-11-01
-venue: 'International Journal of Human–Computer Interaction'
+venue: 'International Journal of Human–Computer Interaction (IJHCI)'
 paperurl: 'https://www.tandfonline.com/doi/pdf/10.1080/10447318.2025.2574511'
 citation: "Spitzer, P., Holstein, J., Morrison, K., Holstein, K., Satzger, G., Kühl, N. (2025) \"Don't be fooled: The misinformation effect of explanations in human–AI collaboration.\" <i>International Journal of Human–Computer Interaction</i>."
 ---

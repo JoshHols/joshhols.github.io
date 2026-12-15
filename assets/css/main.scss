@@ -561,7 +561,8 @@ p, li, blockquote {
 .featured-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.75rem;
+  column-gap: 2rem;
+  row-gap: 1.75rem;
 }
 
 .featured-card {
@@ -571,6 +572,20 @@ p, li, blockquote {
   border-bottom: 1px solid var(--rule);
 }
 
+@media (min-width: 881px) {
+  .featured-grid {
+    row-gap: 0.45rem;
+    grid-auto-rows: auto;
+  }
+
+  .featured-card {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 6;
+    align-content: start;
+  }
+}
+
 .featured-card__mat {
   display: block;
   background: var(--surface);
@@ -578,7 +593,7 @@ p, li, blockquote {
   border-radius: var(--radius-md);
   aspect-ratio: 16 / 10;
   padding: 0.75rem;
-  margin-bottom: 1rem;
+  margin-bottom: 0.55rem;
   overflow: hidden;
   transition: border-color 0.2s ease;
 }
@@ -593,22 +608,33 @@ p, li, blockquote {
   object-fit: contain;
 }
 
-.featured-card__meta {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--ink-muted);
-  margin: 0 0 0.45rem;
+.featured-card__top {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 0.4rem;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.featured-card__year {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+}
+
+.featured-card__venue {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--ink-muted);
+  margin: 0 0 0.2rem;
 }
 
 .featured-card__title {
   font-size: 1.15rem;
   font-weight: 500;
   line-height: 1.3;
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.25rem;
 }
 
 .featured-card__title a {
@@ -623,7 +649,7 @@ p, li, blockquote {
 .featured-card__excerpt {
   font-size: 0.93rem;
   color: var(--ink-secondary);
-  margin: 0 0 0.85rem;
+  margin: 0 0 0.65rem;
   line-height: 1.55;
 }
 

@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/contextual_information
 excerpt: 'This research examines how providing contextual information improves human decisions to delegate tasks to AI, ultimately aiding the design of effective human-AI collaboration systems.'
 date: 2025-05-01
-venue: 'Proceedings of the ACM on Human-Computer Interaction'
+venue: 'Proceedings of the ACM on Human-Computer Interaction (CSCW)'
 paperurl: 'https://dl.acm.org/doi/10.1145/3710999'
 citation: 'Spitzer, P., Holstein, J., Hemmer, P., Vössing, M., Kühl, N., Martin, D., Satzger, G. (2025) "Human Delegation Behavior in Human-AI Collaboration: The Effect of Contextual Information." <i>Proceedings of the ACM on Human-Computer Interaction</i>.'
 ---

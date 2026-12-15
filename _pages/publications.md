@@ -19,35 +19,7 @@ permalink: /publications/
 
   <div class="featured-grid">
     {% for post in featured_pubs %}
-      <article class="featured-card">
-        {% if post.header.teaser %}
-          <a class="featured-card__mat" href="{{ post.url | relative_url }}" aria-hidden="true" tabindex="-1">
-            <img src="{{ post.header.teaser | prepend: '/images/' | relative_url }}" alt="" loading="lazy">
-          </a>
-        {% endif %}
-        <p class="featured-card__meta">
-          {% if post.category == 'manuscripts' %}
-            <span class="tag tag--journal">Journal</span>
-          {% elsif post.category == 'conferences' %}
-            <span class="tag tag--conference">Conference</span>
-          {% else %}
-            <span class="tag tag--preprint">Preprint</span>
-          {% endif %}
-          <span>{{ post.venue }} &middot; {{ post.date | date: "%Y" }}</span>
-        </p>
-        <h3 class="featured-card__title">
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </h3>
-        {% if post.excerpt and post.excerpt != "Automatically imported publication." %}
-          <p class="featured-card__excerpt">{{ post.excerpt }}</p>
-        {% endif %}
-        <div class="featured-card__links">
-          <a href="{{ post.url | relative_url }}">Details</a>
-          {% if post.paperurl %}
-            <a href="{{ post.paperurl }}" rel="noopener noreferrer" target="_blank">Paper &#8599;</a>
-          {% endif %}
-        </div>
-      </article>
+      {% include featured-card.html post=post %}
     {% endfor %}
   </div>
 </section>

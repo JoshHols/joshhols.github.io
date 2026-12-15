@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/perception_of_difficulty
 excerpt: 'This research designs an experiment to understand and compare the perceived difficulty in human-AI interactions, aiming to improve collaboration by accurately evaluating the capabilities of both human and AI agents.'
 date: 2023-04-01
-venue: 'AutomationXP23: Intervening, Teaming, Delegating - Creating Engaging Automation Experiences, CHI ’23'
+venue: 'ACM CHI Workshop on Automation Experience (AutomationXP)'
 paperurl: 'https://matthiasbaldauf.com/automationxp23/papers/AutomationXP23_paper4.pdf'
 citation: 'Spitzer, P., Holstein, J., Vössing, M., Kühl, N. (2023). "On the Perception of Difficulty: Differences between Humans and AI." <i>AutomationXP23: Intervening, Teaming, Delegating - Creating Engaging Automation Experiences, CHI ’23</i>'
 ---

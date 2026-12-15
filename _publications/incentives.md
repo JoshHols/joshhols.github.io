@@ -8,7 +8,7 @@ category: conferences
 permalink: /publication/incentive_alignment_hai
 excerpt: 'This study proposes an alternative incentive mechanism to address systematic overreliance in human-AI collaboration, demonstrating through behavioral experiments that appropriately designed incentives can enhance collaboration quality.'
 date: 2026-06-01
-venue: 'FAccT 2026'
+venue: 'ACM Conference on Fairness, Accountability, and Transparency (FAccT)'
 paperurl: 'https://arxiv.org/pdf/2511.09612'
 citation: 'Holstein, J., Hemmer, P., Satzger, G., Sun, W. (2026) "When Thinking Pays Off: Incentive Alignment for Human-AI Collaboration." <i>FAccT 2026</i>.'
 ---
