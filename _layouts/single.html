@@ -49,7 +49,7 @@ layout: default
 
       {% if page.collection == 'publications' and page.citation %}
         {% assign authors_raw = page.citation | split: "(" | first | strip %}
-        <p class="single-authors">{{ authors_raw | replace: "Holstein, J.", "<span class='author-self'>Holstein, J.</span>" | replace: "Holstein,", "<span class='author-self'>Holstein</span>," }}</p>
+        <p class="single-authors">{{ authors_raw | replace: "Holstein, J.", "<span class='author-self'>Holstein, J.</span>" }}</p>
       {% endif %}
 
       {% if page.collection == 'publications' %}
@@ -86,11 +86,15 @@ layout: default
     </header>
 
     {% if page.header.teaser %}
-      <figure class="single-figure">
-        <div class="figure-mat">
-          <img src="{{ page.header.teaser | prepend: '/images/' | relative_url }}" alt="Conceptual diagram for {{ page.title | escape_once }}">
-        </div>
-      </figure>
+      {% assign teaser_path = page.header.teaser | prepend: '/images/' %}
+      {% assign teaser_exists = site.static_files | where: "path", teaser_path | size %}
+      {% if teaser_exists > 0 %}
+        <figure class="single-figure">
+          <div class="figure-mat">
+            <img src="{{ teaser_path | relative_url }}" alt="Conceptual diagram for {{ page.title | escape_once }}">
+          </div>
+        </figure>
+      {% endif %}
     {% endif %}
 
     {% if page.collection == 'publications' %}

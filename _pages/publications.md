@@ -86,7 +86,7 @@ permalink: /publications/
             {% assign cat_class = "tag--preprint" %}
           {% endif %}
           {% assign authors_raw = post.citation | split: "(" | first | strip %}
-          {% assign authors_fmt = authors_raw | replace: "Holstein, J.", "<span class='author-self'>Holstein, J.</span>" | replace: "Holstein,", "<span class='author-self'>Holstein</span>," %}
+          {% assign authors_fmt = authors_raw | replace: "Holstein, J.", "<span class='author-self'>Holstein, J.</span>" %}
           {% assign raw_abs = post.content | strip_html | strip %}
           {% assign clean_abs = raw_abs | remove: "Download paper here" | remove: "Download preprint here" | strip %}
 
