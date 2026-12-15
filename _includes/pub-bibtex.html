@@ -1,0 +1,27 @@
+{%- assign pub = include.pub -%}
+{%- assign uid = include.uid -%}
+{%- assign custom_bib = site.data.bibtex[pub.url] | default: site.data.bibtex[pub.permalink] -%}
+{%- if custom_bib -%}
+{{ custom_bib | strip | escape }}
+{%- else -%}
+{%- assign pub_year = pub.date | date: "%Y" -%}
+{%- assign authors_raw = pub.citation | split: "(" | first | strip -%}
+{%- assign first_surname = authors_raw | split: "," | first | strip | downcase | replace: " ", "" -%}
+{%- assign bib_type = "misc" -%}
+{%- assign venue_field = "howpublished" -%}
+{%- if pub.category == "manuscripts" -%}
+  {%- assign bib_type = "article" -%}
+  {%- assign venue_field = "journal" -%}
+{%- elsif pub.category == "conferences" -%}
+  {%- assign bib_type = "inproceedings" -%}
+  {%- assign venue_field = "booktitle" -%}
+{%- endif -%}
+{%- assign bib_key_base = pub.slug | default: uid | replace: "-", "_" | downcase -%}
+@{{ bib_type }}&#123;{{ first_surname | default: "holstein" }}{{ pub_year }}{{ bib_key_base }},
+  author = &#123;{{ authors_raw }}&#125;,
+  title = &#123;{{ pub.title | strip_html | strip }}&#125;,
+  {{ venue_field }} = &#123;{{ pub.venue | strip_html | strip }}&#125;,
+  year = &#123;{{ pub_year }}&#125;{% if pub.paperurl %},
+  url = &#123;{{ pub.paperurl }}&#125;{% endif %}
+&#125;
+{%- endif -%}

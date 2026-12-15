@@ -1,0 +1,5 @@
+{% assign pub = include.pub %}
+{% assign uid = include.uid %}
+{% assign clean_citation = pub.citation | strip_html | strip %}
+<span id="cite-{{ uid }}" class="sr-only">{{ clean_citation }}</span>
+<pre id="bib-{{ uid }}" class="sr-only">{% include pub-bibtex.html pub=pub uid=uid %}</pre>

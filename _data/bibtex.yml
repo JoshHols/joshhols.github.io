@@ -1,0 +1,189 @@
+"/publication/hendriks2026thinking": |
+  @inproceedings{hendriks2026thinking,
+    title={Thinking About The Consequences: Design Knowledge For Adherence On Pricing Systems},
+    author={Hendriks, Daniel and Holstein, Joshua and V{\"o}lger, Lukas and Spitzer, Philipp and Satzger, Gerhard},
+    booktitle={Proceedings of the 34th European Conference on Information Systems},
+    series={ECIS 2026},
+    pages={1--18},
+    year={2026},
+    url={https://aisel.aisnet.org/ecis2026/cog_hbis/cog_hbis/27}
+  }
+
+"/publication/incentive_alignment_hai": |
+  @inproceedings{holstein2026when,
+    title={When Thinking Pays Off: Incentive Alignment for Human-AI Collaboration},
+    author={Holstein, Joshua and Hemmer, Patrick and Satzger, Gerhard and Sun, Wei},
+    booktitle={Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency},
+    series={FAccT '26},
+    pages={1139--1165},
+    year={2026},
+    publisher={ACM},
+    doi={10.1145/3805689.3812250},
+    url={https://doi.org/10.1145/3805689.3812250}
+  }
+
+"/publication/uncertainty_human_ai": |
+  @article{holstein2025balancing,
+    title={Balancing the unknown: Exploring human reliance on AI advice under aleatoric and epistemic uncertainty},
+    author={Holstein, Joshua and B{\"o}cking, Lars and Spitzer, Philipp and K{\"u}hl, Niklas and V{\"o}ssing, Michael and Satzger, Gerhard},
+    journal={ACM Transactions on Computer-Human Interaction},
+    volume={32},
+    number={6},
+    pages={1--34},
+    year={2025},
+    publisher={ACM, New York, NY},
+    doi={10.1145/3762813}
+  }
+
+"/publication/ai_assistants_novices": |
+  @inproceedings{holstein2025designing,
+    title={Designing AI Assistants for Novices: Bridging Knowledge Gaps in Onboarding},
+    author={Holstein, Joshua and M{\"u}ller, Patrick and V{\"o}ssing, Michael and Fromm, Hansjoerg},
+    booktitle={Proceedings of the 58th Hawaii International Conference on System Sciences (HICSS)},
+    year={2025},
+    doi={10.24251/HICSS.2025.456}
+  }
+
+"/publication/mental_models_hai": |
+  @inproceedings{holstein2025development,
+    title={Development of Mental Models in Human-AI Collaboration: A Conceptual Framework},
+    author={Holstein, Joshua and Satzger, Gerhard},
+    booktitle={ICIS 2025 Proceedings},
+    year={2025},
+    url={https://aisel.aisnet.org/icis2025/hti/hti/2}
+  }
+
+"/publication/misinformation_effect_xai": |
+  @article{spitzer2025dont,
+    title={Don't Be Fooled: The Misinformation Effect of Explanations in Human--AI Collaboration},
+    author={Spitzer, Philipp and Holstein, Joshua and Morrison, Katelyn and Holstein, Kenneth and Satzger, Gerhard and K{\"u}hl, Niklas},
+    journal={International Journal of Human--Computer Interaction},
+    volume={42},
+    number={12},
+    pages={8996--9024},
+    year={2025},
+    publisher={Informa UK Limited},
+    doi={10.1080/10447318.2025.2574511}
+  }
+
+"/publication/contextual_information": |
+  @article{spitzer2025human,
+    title={Human Delegation Behavior in Human-AI Collaboration: The Effect of Contextual Information},
+    author={Spitzer, Philipp and Holstein, Joshua and Hemmer, Patrick and V{\"o}ssing, Michael and K{\"u}hl, Niklas and Martin, Dominik and Satzger, Gerhard},
+    journal={Proceedings of the ACM on Human-Computer Interaction},
+    volume={9},
+    number={2},
+    articleno={CSCW101},
+    numpages={28},
+    year={2025},
+    publisher={Association for Computing Machinery},
+    doi={10.1145/3710999},
+    url={https://doi.org/10.1145/3710999}
+  }
+
+"/publication/designing_systems_for_data_understanding": |
+  @article{holstein2023sanitizing,
+    title={Sanitizing data for analysis: Designing systems for data understanding},
+    author={Holstein, Joshua and Schemmer, Max and Jakubik, Johannes and V{\"o}ssing, Michael and Satzger, Gerhard},
+    journal={Electronic Markets},
+    volume={33},
+    number={1},
+    pages={52},
+    year={2023},
+    publisher={Springer},
+    doi={10.1007/s12525-023-00677-w}
+  }
+
+"/publication/think_once_reflect_twice": |
+  @misc{holstein2026think,
+    title={Think Once, Reflect Twice: How Feedback Shapes Human-AI Collaboration},
+    author={Holstein, Joshua and Spitzer, Philipp and Sch{\"a}fer, Sebastian and F{\"o}rster, Maximilian and Satzger, Gerhard},
+    year={2026},
+    eprint={2610.19991},
+    archivePrefix={arXiv},
+    primaryClass={cs.HC},
+    url={https://arxiv.org/abs/2610.19991}
+  }
+
+"/publication/Data_Understanding_for_Data-Ce": |
+  @article{holstein2026data,
+    title={Data Understanding for Data-Centric AI -- Framework Development and Review of Current Methods},
+    author={Holstein, Joshua and Spitzer, Philipp and Gensch, Sebastian and Hoell, Michael and V{\"o}ssing, Michael and K{\"u}hl, Niklas},
+    journal={Business \& Information Systems Engineering},
+    year={2026},
+    doi={10.1007/s12599-026-00987-1},
+    url={https://publikationen.bibliothek.kit.edu/1000190373}
+  }
+
+"/publication/dq_challenges_rag": |
+  @inproceedings{muller2025data,
+    title={Data Quality Challenges in Retrieval-Augmented Generation},
+    author={M{\"u}ller, Lukas and Holstein, Joshua and Bause, Sebastian and Satzger, Gerhard and K{\"u}hl, Niklas},
+    booktitle={ICIS 2025 Proceedings},
+    year={2025},
+    url={https://aisel.aisnet.org/icis2025/da_bus/da_bus/9/}
+  }
+
+"/publication/data_sharing_ecosystems": |
+  @inproceedings{fassnacht2025multi,
+    title={A Multi-Actor Benefit Classification for Inter-Organizational Data Sharing in Ecosystems},
+    author={Fassnacht, Michael and M{\"u}ller, Julian and Benz, Carina and Holstein, Joshua and Satzger, Gerhard},
+    booktitle={ICIS 2025 Proceedings},
+    year={2025},
+    url={https://aisel.aisnet.org/icis2025/digitstrategy/digitstrategy/2/}
+  }
+
+"/publication/Hybrid_Automation_Experiences_": |
+  @inproceedings{spitzer2025hybrid,
+    title={Hybrid Automation Experiences -- Communication, Coordination, and Collaboration within Human-AI Teams},
+    author={Spitzer, Philipp and Baldauf, Matthias and Palanque, Philippe and Roto, Virpi and Morrison, Katelyn and Zipperling, Dominik and Holstein, Joshua},
+    booktitle={Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA '25)},
+    year={2025},
+    url={https://publikationen.bibliothek.kit.edu/1000183591}
+  }
+
+"/publication/From_Consumption_to_Collaborat": |
+  @inproceedings{holstein2025from,
+    title={From Consumption to Collaboration: Measuring Interaction Patterns to Augment Human Cognition in Open-Ended Tasks},
+    author={Holstein, Joshua and Diener, Maximilian and Spitzer, Philipp},
+    booktitle={CHI 2025 Workshop: Tools for Thought: Research and Design for Understanding, Protecting, and Augmenting Human Cognition with Generative AI},
+    year={2025},
+    url={https://publikationen.bibliothek.kit.edu/1000182350}
+  }
+
+"/publication/data_understanding_framework": |
+  @inproceedings{holstein2024understanding,
+    title={Understanding Data Understanding: A Framework to Navigate the Intricacies of Data Analytics},
+    author={Holstein, Joshua and Spitzer, Philipp and Hoell, Michael and V{\"o}ssing, Michael and K{\"u}hl, Niklas},
+    booktitle={European Conference on Information Systems (ECIS)},
+    year={2024},
+    url={https://aisel.aisnet.org/ecis2024/track07_busanalytics/track07_busanalytics/5/}
+  }
+
+"/publication/Bridging_Domain_Expertise_and_": |
+  @inproceedings{holstein2024bridging,
+    title={Bridging Domain Expertise and AI through Data Understanding},
+    author={Holstein, Joshua},
+    booktitle={Companion Proceedings of the 29th International Conference on Intelligent User Interfaces (IUI '24)},
+    year={2024},
+    url={https://publikationen.bibliothek.kit.edu/1000170691}
+  }
+
+"/publication/perception_of_difficulty": |
+  @inproceedings{spitzer2023perception,
+    title={On the Perception of Difficulty: Differences between Humans and AI},
+    author={Spitzer, Philipp and Holstein, Joshua and V{\"o}ssing, Michael and K{\"u}hl, Niklas},
+    booktitle={AutomationXP23: Intervening, Teaming, Delegating -- Creating Engaging Automation Experiences, CHI '23},
+    year={2023},
+    url={https://matthiasbaldauf.com/automationxp23/papers/AutomationXP23_paper4.pdf}
+  }
+
+"/publication/anomaly_investigation": |
+  @misc{schemmer2023towards,
+    title={Towards Meaningful Anomaly Detection: The Effect of Counterfactual Explanations on the Investigation of Anomalies in Multivariate Time Series},
+    author={Schemmer, Max and Holstein, Joshua and Bauer, Niklas and V{\"o}ssing, Michael and K{\"u}hl, Niklas and Satzger, Gerhard},
+    year={2023},
+    eprint={2302.03302},
+    archivePrefix={arXiv},
+    url={https://arxiv.org/pdf/2302.03302.pdf}
+  }

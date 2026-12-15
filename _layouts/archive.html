@@ -2,23 +2,22 @@
 layout: default
 ---
 
-{% if page.header.overlay_color or page.header.overlay_image or page.header.image %}
-  {% include page__hero.html %}
-{% endif %}
+<div class="container container--wide page-shell">
+  {% if page.title %}
+    <header class="page-header">
+      {% if page.eyebrow %}
+        <p class="eyebrow">{{ page.eyebrow }}</p>
+      {% endif %}
+      <h1 class="page-header__title">{{ page.title }}</h1>
+      {% if page.subtitle %}
+        <p class="page-header__subtitle">
+          {{ page.subtitle }}{% if page.show_profile_links %} Full citation records are also available on <a href="{{ site.author.googlescholar }}" rel="noopener noreferrer" target="_blank">Google Scholar</a> and <a href="{{ site.author.orcid }}" rel="noopener noreferrer" target="_blank">ORCID</a>.{% endif %}
+        </p>
+      {% endif %}
+    </header>
+  {% endif %}
 
-{% if page.url != "/" and site.breadcrumbs %}
-  {% unless paginator %}
-    {% include breadcrumbs.html %}
-  {% endunless %}
-{% endif %}
-
-<div id="main" role="main">
-  {% include sidebar.html %}
-
-  <div class="archive">
-    {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
-    {% endunless %}
+  <div class="page-body">
     {{ content }}
   </div>
 </div>

@@ -1,12 +1,9 @@
 {% include base_path %}
 
-<!-- start custom head snippets -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231C5434'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='600' fill='%23FAF8F4' letter-spacing='-1'%3EJH%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#FAF8F4">
 
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='35' cy='35' r='16' fill='%23334155'/><path d='M5 95 C 5 60 65 60 65 95' fill='%23334155'/><path d='M75 10 Q 75 35 100 35 Q 75 35 75 60 Q 75 35 50 35 Q 75 35 75 10 Z' fill='%230284c7'/><path d='M85 65 Q 85 75 95 75 Q 85 75 85 85 Q 85 75 75 75 Q 85 75 85 65 Z' fill='%2338bdf8'/></svg>">
-<meta name="theme-color" content="#f8fafc">
-<link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
-
-<script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
+{% if page.math %}
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
     tex2jax: {
@@ -15,6 +12,5 @@
     }
   });
 </script>
-<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML' async></script>
-
-<!-- end custom head snippets -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/latest.js?config=TeX-MML-AM_CHTML" async></script>
+{% endif %}
