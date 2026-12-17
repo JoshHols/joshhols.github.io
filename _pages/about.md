@@ -76,9 +76,9 @@ redirect_from:
     <article class="pillar">
       <p class="pillar__kicker">Pillar 01 &middot; Information</p>
       <h3 class="pillar__title">Knowing When to Rely on Whom</h3>
-      <p class="pillar__subtitle">Uncertainty, context, and mental models</p>
+      <p class="pillar__subtitle">Uncertainty, context, and understanding</p>
       <p class="pillar__desc">
-        Studying how aleatoric vs. epistemic uncertainty, data contextualization, and inaccurate explanations shape human reliance and domain mental models.
+        Studying what information people need to decide when to follow AI advice, and how that information shapes their reliance and their understanding of the task.
       </p>
       <div class="pillar__refs">
         <a href="{{ '/publication/uncertainty_human_ai' | relative_url }}">TOCHI &rsquo;25</a>
@@ -90,9 +90,9 @@ redirect_from:
     <article class="pillar">
       <p class="pillar__kicker">Pillar 02 &middot; Incentives</p>
       <h3 class="pillar__title">Rewarding the Human Contribution</h3>
-      <p class="pillar__subtitle">Utility models and incentive alignment</p>
+      <p class="pillar__subtitle">Rewards, effort, and human judgment</p>
       <p class="pillar__desc">
-        Demonstrating why prevailing reward structures induce rational overreliance, and designing accuracy-contingent incentives that restore human&ndash;AI complementarity.
+        Examining how the way people are incentivized shapes their reliance on AI, and designing reward structures that keep human judgment worth contributing.
       </p>
       <div class="pillar__refs">
         <a href="{{ '/publication/incentive_alignment_hai' | relative_url }}">FAccT &rsquo;26</a>
@@ -102,10 +102,10 @@ redirect_from:
 
     <article class="pillar">
       <p class="pillar__kicker">Pillar 03 &middot; Skills</p>
-      <h3 class="pillar__title">Retaining Task Expertise</h3>
-      <p class="pillar__subtitle">Reflection, friction, and long-term capability</p>
+      <h3 class="pillar__title">Retaining Task Skills</h3>
+      <p class="pillar__subtitle">Reflection and long-term skill</p>
       <p class="pillar__desc">
-        Investigating how reliance feedback and deliberate friction in generative AI protect independent critical thinking and prevent deskilling over repeated use.
+        Investigating how AI tools can support independent thinking, so that people keep and build their own skills over time.
       </p>
       <div class="pillar__refs">
         <a href="{{ '/publication/think_once_reflect_twice' | relative_url }}">arXiv &rsquo;26</a>
