@@ -140,6 +140,10 @@ redirect_from:
 
   <ul class="news-list">
     <li class="news-item">
+      <span class="news-item__date">Dec 2026</span>
+      <p class="news-item__text"><a href="{{ '/publication/lost_in_formulation' | relative_url }}"><em>Lost in Formulation: Disentangling and Measuring Prompt Sensitivity</em></a> accepted at <strong>ICLR 2027</strong>.</p>
+    </li>
+    <li class="news-item">
       <span class="news-item__date">Nov 2026</span>
       <p class="news-item__text">Serving as Area Chair for <strong>ACM FAccT 2027</strong> and Demo Chair for <strong>WI 2027</strong> (with Niklas K&uuml;hl).</p>
     </li>
