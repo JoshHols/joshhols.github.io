@@ -3,7 +3,7 @@ title: "When Modalities (Dis)Agree: How Decomposing Multi-Modal AI Advice Shapes
 collection: publications
 category: conferences
 permalink: /publication/when_modalities_disagree
-date: 2026-12-18
+date: 2027-01-02
 venue: 'ACM CHI Conference on Human Factors in Computing Systems (CHI)'
 paperurl: 'https://arxiv.org/pdf/2611.28017'
 citation: 'Mishra, N., Holstein, J., Bigge, P., Satzger, G., &amp; Spitzer, P. (2027). "When Modalities (Dis)Agree: How Decomposing Multi-Modal AI Advice Shapes Appropriate Reliance." <i>Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI 2027)</i>.'

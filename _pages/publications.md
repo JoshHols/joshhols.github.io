@@ -45,7 +45,7 @@ permalink: /publications/
         Journals <span class="filter-pill__count">{{ journal_pubs.size }}</span>
       </button>
       <button type="button" class="filter-pill" data-category="conferences" aria-pressed="false">
-        Conferences &amp; Workshops <span class="filter-pill__count">{{ conference_pubs.size }}</span>
+        Conferences <span class="filter-pill__count">{{ conference_pubs.size }}</span>
       </button>
       <button type="button" class="filter-pill" data-category="preprints" aria-pressed="false">
         Preprints <span class="filter-pill__count">{{ preprint_pubs.size }}</span>
